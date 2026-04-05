@@ -1,0 +1,1 @@
+enum ModoDispositivo { base, rover }
