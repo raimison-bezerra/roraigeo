@@ -168,10 +168,6 @@ Este app foi desenvolvido e testado exclusivamente com:
 
 ## Licença
 
----
-
-## Licença
-
 **Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)**
 
 Copyright © 2026 Raimison Bezerra de Almeida — Boa Vista, Roraima, Brasil.
@@ -189,11 +185,11 @@ Para uso comercial, entre em contato com o autor.
 [![CC BY-NC 4.0](https://licensebuttons.net/l/by-nc/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt_BR)
 
 > Este projeto foi desenvolvido como Trabalho de Conclusão de Curso (TCC).  
-> Uma versão comercial aprimorada está em desenvolvimento separado.---
 
 ## Autor
 
-**Raimison Bezerra de Almeida**  
+**Raimison Bezerra de Almeida** 
+raimison01@gmail.com 
 Boa Vista, Roraima — Brasil  
 Ano: 2026
 
