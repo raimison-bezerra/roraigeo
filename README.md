@@ -166,6 +166,7 @@ Este app foi desenvolvido e testado exclusivamente com:
 
 ---
 
+
 ## Licença
 
 **Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)**
@@ -188,9 +189,7 @@ Para uso comercial, entre em contato com o autor.
 
 ## Autor
 
-**Raimison Bezerra de Almeida** 
-raimison01@gmail.com 
+**Raimison Bezerra de Almeida**  
+raimison01@gmail.com  
 Boa Vista, Roraima — Brasil  
 Ano: 2026
-
-> Projeto desenvolvido como TCC — Sistema RTK GNSS de baixo custo para regiões remotas.
